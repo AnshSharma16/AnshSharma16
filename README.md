@@ -98,8 +98,7 @@ I primarily work with **Python, FastAPI, PostgreSQL, SQLAlchemy, and Docker**. I
 ## 📫 Connect
 
 - **GitHub:** [AnshSharma16](https://github.com/AnshSharma16)
-- **LinkedIn:** Add your LinkedIn profile URL here
-
+- **LinkedIn:** [Ansh Sharma](https://www.linkedin.com/in/ansh-sharma-a9a689284/)
 ---
 
 *Building, testing, and learning through practical software engineering projects.*
