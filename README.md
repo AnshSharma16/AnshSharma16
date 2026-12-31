@@ -1,70 +1,64 @@
 # Hi, I'm Ansh Sharma 👋
 
-### Python Backend Developer | AI & Data Applications
+### Python Backend Developer | Backend, AI & Data Applications
 
-Computer Science graduate focused on building backend applications, asynchronous systems, workflow automation, and data pipelines.
+Computer Science graduate focused on building backend services, workflow automation systems, and data-driven applications.
 
-I primarily work with **Python, FastAPI, PostgreSQL, SQLAlchemy, and Docker**. I am interested in backend architecture, database design, task processing, API reliability, testing, and practical AI applications.
+My primary backend stack is **Python, FastAPI, PostgreSQL, SQLAlchemy, and Docker**. I also build full-stack applications and integrate AI capabilities where they solve practical problems.
 
-- 🎓 B.Tech in Computer Science — GLA University, 2026
+- 🎓 B.Tech in Computer Science — GLA University
 - 💻 Primary language: Python
-- 🔍 Interests: Backend Engineering, Distributed Systems, AI Applications, and Data Engineering
+- 🔍 Interests: Backend Engineering, API Development, Data Engineering, and AI Applications
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. [Orchestrix](https://github.com/AnshSharma16/Orchestrix)
-**Asynchronous Workflow Orchestration Platform**
+### [Orchestrix](https://github.com/AnshSharma16/Orchestrix)
+**Backend Workflow Automation Engine**
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy 2.0` `Pydantic v2` `AsyncIO`
 
-- Developed REST APIs for authentication, workspaces, workflows, nodes, and edges.
-- Implemented workflow graph validation, conditional branching, and immutable published workflow snapshots.
-- Built a PostgreSQL-backed execution queue with row-locking job claims using `FOR UPDATE SKIP LOCKED`.
-- Implemented expired-job recovery, retry handling with backoff and jitter, and per-node execution tracking.
-- Added adapter-based execution for integrations such as webhooks and LLM operations.
+- Built APIs for authentication, workspaces, workflows, nodes, and edges.
+- Implemented directed workflow graph validation, conditional branching, and immutable published workflow snapshots.
+- Developed a PostgreSQL-backed execution queue with a separate worker process.
+- Used PostgreSQL row-level locking with `FOR UPDATE SKIP LOCKED` for job claiming.
+- Implemented expired-job recovery, node-level retries with exponential backoff and jitter, and execution history.
+- Integrated webhook and LLM adapters.
 
-### 2. [Notification Engine](https://github.com/AnshSharma16/notification-engine)
-**Asynchronous Multi-Channel Notification Service**
+### [DispatchCore](https://github.com/AnshSharma16/DispatchCore)
+**Asynchronous Email Notification Delivery Backend**
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `AsyncIO`
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy 2.0` `Pydantic v2` `Alembic`
 
-- Built notification APIs with asynchronous delivery through email, SMS, push, and webhook adapters.
-- Implemented idempotency using PostgreSQL unique constraints.
-- Added bounded exponential backoff, jitter, and adapter-level timeouts.
-- Organized notification delivery using channel-specific adapters and backend service layers.
+- Developed REST APIs to create and retrieve email notifications.
+- Implemented asynchronous database operations and SMTP email delivery.
+- Added delivery status and attempt tracking with a maximum of five attempts and exponential backoff.
+- Implemented atomic notification claiming to prevent duplicate concurrent claims.
+- Built a recovery worker to detect and re-queue stale processing records.
+- Prepared a structured QA suite with 20 documented test cases, Postman requests, and database verification.
 
-### 3. [DataForge](https://github.com/AnshSharma16/DataForge)
-**Modular ETL Data Pipeline**
+### [DataForge](https://github.com/AnshSharma16/DataForge)
+**Modular Data Ingestion, Validation & ETL Pipeline**
 
 `Python` `Pandas` `Pydantic` `SQLAlchemy` `PostgreSQL` `Pytest`
 
-- Developed a CSV ingestion and transformation pipeline.
-- Implemented data cleaning and schema validation with row-level error reporting.
-- Separated valid and invalid records for downstream processing.
-- Added PostgreSQL loading with conflict-aware upserts and transaction handling.
-- Created automated tests for ingestion, transformation, validation, reporting, and loading.
+- Built a CSV ingestion and transformation pipeline for customer records.
+- Cleaned and normalized input data, then validated records using Pydantic schemas.
+- Separated valid and invalid records and generated row-level validation reports.
+- Loaded valid records into PostgreSQL using conflict-aware upserts and transaction handling.
+- Added pipeline metrics, structured logging, automated tests, and CI checks.
 
-### 4. [Engineering Labs](https://github.com/AnshSharma16/engineering-labs)
-**Backend Engineering & CI/CD Practice**
+### [TaskPilot AI](https://github.com/AnshSharma16/taskpilot-ai)
+**AI-Powered Task & Productivity Management Application**
 
-`Python` `GitHub Actions` `Pytest` `Ruff` `pip-audit`
+`React` `Vite` `Node.js` `Express.js` `MongoDB` `JWT` `Zod` `Google Gemini`
 
-- Maintain practical labs covering backend engineering, CI/CD, cloud, security, and distributed systems.
-- Configured GitHub Actions to test Python 3.11, 3.12, and 3.13.
-- Integrated Ruff linting and formatting checks, pytest, and dependency vulnerability auditing.
-- Configured test-result artifacts for workflow runs.
-
-### 5. [InsightFlow](https://github.com/AnshSharma16/InsightFlow2)
-**NLP-Based Review Analytics**
-
-`Python` `Pandas` `Scikit-learn` `TF-IDF` `Streamlit`
-
-- Worked with the Amazon Review Polarity dataset.
-- Built text preprocessing and feature extraction using TF-IDF.
-- Applied machine learning models including LinearSVC and Logistic Regression.
-- Developed a Streamlit dashboard for review sentiment analysis.
+- Built a full-stack task management application with task creation, updates, filtering, sorting, and progress tracking.
+- Implemented user registration, login, password hashing, and JWT-protected routes.
+- Added request validation with Zod and user-specific task access.
+- Integrated Google Gemini to generate structured, sequential task breakdowns.
+- Developed a responsive React dashboard with loading and error states.
 
 ---
 
@@ -72,26 +66,24 @@ I primarily work with **Python, FastAPI, PostgreSQL, SQLAlchemy, and Docker**. I
 
 | Category | Technologies |
 |---|---|
-| Languages | Python, SQL |
-| Backend | FastAPI, REST APIs, Pydantic |
-| Databases | PostgreSQL, SQLAlchemy, Alembic |
-| Python Engineering | AsyncIO, BackgroundTasks, OOP |
-| Data | Pandas, NumPy, ETL, Data Validation |
-| Machine Learning | Scikit-learn, NLP, TF-IDF |
-| DevOps & CI/CD | Docker, Docker Compose, GitHub Actions |
-| Testing & Quality | Pytest, Ruff, pip-audit |
-| Tools | Git, GitHub, Linux, Streamlit |
+| Languages | Python, SQL, JavaScript |
+| Backend | FastAPI, Node.js, Express.js, REST APIs |
+| Databases & ORM | PostgreSQL, MongoDB, SQLAlchemy, Mongoose, Alembic |
+| Validation & Authentication | Pydantic, Zod, JWT, bcrypt |
+| Data Engineering | Pandas, ETL, Data Validation, Data Quality |
+| AI Integration | Google Gemini API, LLM API Integration |
+| Testing & Quality | Pytest, pytest-asyncio, Postman, Ruff |
+| DevOps & Tools | Docker, Git, GitHub, GitHub Actions |
 
 ---
 
-## 📚 Current Learning Focus
+## 📚 Current Focus
 
-- Advanced Python and backend architecture
-- Redis, caching, and background job processing
-- Distributed systems and PostgreSQL performance
-- CI/CD, cloud deployment, and infrastructure automation
-- Observability, application reliability, and security
-- LLM integrations, embeddings, and Retrieval-Augmented Generation
+- Strengthening Python backend development and API design.
+- Improving database design, SQL, and PostgreSQL performance.
+- Practising testing strategies, debugging, and software engineering workflows.
+- Building reliable services with clear separation of concerns.
+- Improving deployment and CI/CD practices.
 
 ---
 
@@ -99,6 +91,7 @@ I primarily work with **Python, FastAPI, PostgreSQL, SQLAlchemy, and Docker**. I
 
 - **GitHub:** [AnshSharma16](https://github.com/AnshSharma16)
 - **LinkedIn:** [Ansh Sharma](https://www.linkedin.com/in/ansh-sharma-a9a689284/)
+
 ---
 
-*Building, testing, and learning through practical software engineering projects.*
+*Building, testing, and improving practical software systems.*
